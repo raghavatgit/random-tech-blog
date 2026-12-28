@@ -1,50 +1,35 @@
-# Random Tech Blog
+<p align="center">
+  <img src="./docs/header.svg" width="100%" alt="Random Tech Blog. An open book, with the shadow of leaves moving across it" />
+</p>
 
-[![HTML5](https://img.shields.io/badge/HTML5-Structured-E34F26.svg?style=flat-square&logo=html5)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-Clean%20Typography-1572B6.svg?style=flat-square&logo=css3)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+A small blog, written by hand in HTML and CSS. It has four pages, and five short articles about HTML and CSS.
 
-A minimalist, readable personal engineering blog template designed for technical writeups, tutorials, and computer science reflections.
+<p align="center">
+  <img src="./docs/home.webp" width="100%" alt="The front page of Raghav's Tech Blog, with three of its articles" />
+</p>
 
----
+## Read it
 
-## Overview
+Download the repository and open [Raghav_155/index.html](./Raghav_155/index.html). There's nothing to install.
 
-Random Tech Blog provides a distraction-free reading experience for developer content. Focuses on typographic hierarchy, readable line lengths, code snippet styling, and responsive readability across mobile and desktop viewports.
+The five articles are on [blog.html](./Raghav_155/blog.html):
 
----
+1. Understanding HTML semantics
+2. The CSS box model
+3. Flexbox
+4. CSS Grid
+5. Responsive design
 
-## Features
+## Use it as a starting point
 
-* **Readable Typography:** Carefully balanced font scales, line-heights, and contrast ratios.
-* **Code Block Formatting:** Clean styling for syntax and developer snippets.
-* **Zero Dependencies:** Pure HTML5 and CSS for instant page loads and straightforward customization.
+Every page shares one [stylesheet](./Raghav_155/css/style.css). To write a post, copy one of the articles in `blog.html` and change the text, then link to it from the front page.
 
----
+Longer Markdown posts are in [Raghav_155/posts](./Raghav_155/posts), [content/posts](./content/posts) and [posts](./posts). The site doesn't link to them yet. `src/` and `tests/` are separate experiments.
 
-## Author
+These days I keep shorter notes in [til](https://github.com/raghavatgit/til).
 
-* **Raghav Goyal** (@raghavatgit)
+<p align="center">
+  <a href="https://github.com/raghavatgit/Zenflow-3D"><img src="./docs/next.svg" width="100%" alt="Next stop: Zenflow 3D" /></a>
+</p>
 
-## Technical Verification (2026-10-01)
-- Verification Target: Update deployment instructions, lighthouse audit score, and architecture
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
-
-## Technical Verification (2026-10-02)
-- Verification Target: Publish content delivery pipeline guide and build optimization metrics
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
-
-## Technical Verification (2026-10-03)
-- Verification Target: Update static site generation benchmarks, content workflows, and metadata tags
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
-
-## Technical Verification (2026-10-04)
-- Verification Target: Update mathematical formula rendering documentation and typography guide
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
+[Raghav Goyal](https://github.com/raghavatgit) · [Issues](https://github.com/raghavatgit/random-tech-blog/issues)
